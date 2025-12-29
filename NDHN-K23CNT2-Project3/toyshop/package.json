@@ -1,0 +1,12 @@
+{
+  "name": "toystore-image-generator",
+  "version": "1.0.0",
+  "description": "Generate placeholder images for ToyStore project",
+  "main": "generate-images.js",
+  "scripts": {
+    "generate-images": "node generate-images.js"
+  },
+  "dependencies": {
+    "canvas": "^2.11.2"
+  }
+}
